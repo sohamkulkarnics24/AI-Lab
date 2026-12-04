@@ -1,1 +1,1 @@
-##All the programs executed in AI Lab
+All the programs executed in AI Lab
